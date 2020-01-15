@@ -2,6 +2,12 @@ Amendments are used when a range officer or agreement holder wants to make chang
 
 ### Files
 
+[AH-initiated-amendment.pdf](files/AH-initiated-amendment.pdf)
+
+[Minor-amendment-staff-DM-flow.pdf](files/Minor-amendment-staff-DM-flow.pdf)
+
+[RUP-Amendment-Basics.docx](files/RUP-Amendment-Basics.docx)
+
 Here's the legislation that relates to RUP amendments, to make sure we meet legal requirements: [http://www.bclaws.ca/civix/document/id/lc/statreg/19_2004#division_d2e1226](http://www.bclaws.ca/civix/document/id/lc/statreg/19_2004#division_d2e1226)
 
 ## Information
