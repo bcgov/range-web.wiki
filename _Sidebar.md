@@ -9,3 +9,5 @@
 [Attachments](attachments)
 
 [RUP versioning](rup-versioning)
+
+[Statuses and Permissions](statuses-and-permissions)
