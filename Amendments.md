@@ -10,7 +10,7 @@ Amendments are used when a range officer or agreement holder wants to make chang
 
 Here's the legislation that relates to RUP amendments, to make sure we meet legal requirements: [http://www.bclaws.ca/civix/document/id/lc/statreg/19_2004#division_d2e1226](http://www.bclaws.ca/civix/document/id/lc/statreg/19_2004#division_d2e1226)
 
-## Information
+# Information
 
 There are two sub-workflows when creating amendments: [minor](#minor-amendments) and [mandatory](#mandatory-amendments).
 
