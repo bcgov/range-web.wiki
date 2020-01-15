@@ -118,8 +118,13 @@ Next statuses: `TODO`
 
 # Editable statuses (WIP)
 
-For Range Officers:
+
+**For Range Officers:**
+
 [Staff Draft (6)](#staff-draft), [Submitted For Review (13)](#submitted-for-review)
 
-For Agreement Holders:
+Only ROs are able to create new RUPs.
+
+**For Agreement Holders:**
+
 [Created (1)](#created), [Changes Requested (5)](#changes-requested), [Recommended For Submission (19)](#recommended-for-submission)
