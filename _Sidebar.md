@@ -10,4 +10,4 @@
 
 [RUP versioning](rup-versioning)
 
-[Statuses and Permissions](statuses-and-permissions)
+[Permissions and Statuses](permissions-and-statuses)
