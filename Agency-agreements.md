@@ -8,11 +8,13 @@
 
 Agents are users who have been delegated by agreement holders to sign RUPs for them.
 
-- Agents are able to be agreement holders for their own RANs, and agents for others at the same time.
+- Agents are able to be agreement holders for their own RANs, and agents for others at the same time. ??LM: what about agents that don’t have RANs therefore don’t have their own CLIENT# (ex. a ranch manager for a corporation)?
 
-- Users can be both an agreement holder and agent on the same RAN.
+- Users can be both an agreement holder and agent for another AH on the same RAN.
 
 - Agents can represent *multiple* users. 
+
+- either the agent OR the agreement holder can sign (having an agent doesn’t take away the legal right of the AH)
 
 # Ideas
 
@@ -25,4 +27,4 @@ Agents are users who have been delegated by agreement holders to sign RUPs for t
 
 # Questions
 
-- [ ]  Which actions do delegated users need to be able to do? Is it just signing the RUP?
+- [ ]  Which actions do delegated users need to be able to do? Is it just signing the RUP? LM: in its most basic form anything that the AH can do (ex. provide RUP content, create amendments etc.)
