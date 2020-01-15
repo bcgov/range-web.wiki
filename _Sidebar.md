@@ -4,6 +4,8 @@
 
 [Agency agreements](agency-agreements)
 
+[Amendments](amendments)
+
 # RUP contents
 
 [Attachments](attachments)
