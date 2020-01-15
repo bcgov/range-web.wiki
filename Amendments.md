@@ -34,7 +34,7 @@ We should add some kind of navigation to view the latest approved version of an 
 
 - When a change is required by legislation or the decision maker determines (following a recommendation by staff) that changes are need to the plan to address management conditions
 - Same workflow as when working on a new RUP (including requiring AH signatures and DM review and approval decision)
-- Staff initiated amendments are always mandatory requiring AH and DM signatures
+- Staff initiated amendments are always mandatory, requiring AH and DM signatures
 
 # Ideas
 
