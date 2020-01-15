@@ -1,4 +1,7 @@
 # RUP Statuses (WIP)
+
+![Status table](https://user-images.githubusercontent.com/8854811/72479972-c0fd1180-37aa-11ea-9b6f-fad2343d6694.jpg)
+
 > Status name (Status ID) `Role that can take action` 
 
 ## Unused Statuses
