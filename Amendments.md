@@ -32,14 +32,17 @@ We should add some kind of navigation to view the latest approved version of an 
 
 ## Mandatory amendments
 
-- When a change is required by legislation or the decision maker determines (following a recommendation by staff) that changes are need to the plan to address management conditions
-- Same workflow as when working on a new RUP (including requiring AH signatures and DM review and approval decision)
-- Staff initiated amendments are always mandatory, requiring AH and DM signatures
+- When a change is required by legislation
+- Staff recommends an amendment, and decision maker determines if it is necessary (do we need to add a UI for staff to do this?)
+- Same workflow as when working on a new RUP (including requiring AH signatures and DM review and decision)
+- Staff initiated amendments are always mandatory
+- Require AH and DM signatures
 
 # Ideas
 
 - Add another "View amendments" button to the frontend that goes to a page like the "View versions" page but filters for previous versions that are amendments - should probably get only the latest version of each amendment to show final status
 - need to discuss recall and discard options for amendments so that if staff or AH determine not proceed with an amendment it no longer prevents them from starting another amendment (think one amendment at a time rule)
+  - Can we add a button that appears in every stage of an amendment that allows range officers to bail out of an amendment? (as well, who should have the permission to discard an ongoing amendment? I would assume not agreement holders, especially if it's a mandatory amendment)
 
 # Issues
 
