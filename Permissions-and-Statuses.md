@@ -130,4 +130,4 @@ Only ROs are able to create new RUPs.
 
 **For Agreement Holders:**
 
-[Created (1)](#created), [Changes Requested (5)](#changes-requested), [Recommended For Submission (19)](#recommended-for-submission)
+[Created (1)](#created), [Changes Requested (5)](#changes-requested), [Not Approved - Further Work Required (10)](#not-approved-further-work-required), [Recommended For Submission (19)](#recommended-for-submission)
